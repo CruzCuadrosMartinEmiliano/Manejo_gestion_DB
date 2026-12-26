@@ -1,0 +1,182 @@
+.design-lesson-content {
+  display: grid;
+  width: min(940px, calc(100% - 64px));
+  gap: 18px;
+  margin: 0 auto;
+  padding: 38px 0 70px;
+}
+
+.design-story,
+.design-lesson {
+  border: 1px solid #eee8e2;
+  border-radius: 22px;
+  background: #fffefa;
+  box-shadow: 0 8px 23px rgba(79, 63, 91, 0.045);
+}
+
+.design-story {
+  padding: 25px 28px;
+  background: #fff3e7;
+  color: #665c68;
+}
+
+.design-story p,
+.design-lesson > p,
+.design-code-group > p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.85;
+}
+
+.design-lesson {
+  padding: clamp(22px, 4vw, 36px);
+  color: #6d6671;
+}
+
+.design-lesson-heading {
+  display: grid;
+  align-items: center;
+  grid-template-columns: 39px minmax(0, 1fr);
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.design-lesson-number {
+  display: grid;
+  width: 39px;
+  height: 39px;
+  place-items: center;
+  border-radius: 14px;
+  background: #f1eafb;
+  color: var(--purple);
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.design-lesson h2 {
+  margin: 0;
+  color: #443d4a;
+  font-family: var(--font-display);
+  font-size: clamp(21px, 3vw, 29px);
+  font-weight: 700;
+  letter-spacing: -0.8px;
+  line-height: 1.3;
+}
+
+.design-lesson > p {
+  margin: 13px 0 0;
+}
+
+.design-code-group {
+  display: grid;
+  gap: 10px;
+  margin-top: 21px;
+  padding: 20px;
+  border: 1px solid #eee7f5;
+  border-radius: 17px;
+  background: #faf7ff;
+}
+
+.design-code-group h3 {
+  margin: 0;
+  color: var(--purple);
+  font-family: var(--font-display);
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.design-code-group > p {
+  color: #6d6671;
+}
+
+.design-code {
+  overflow-x: auto;
+  margin: 0;
+  padding: 16px 18px;
+  border-radius: 12px;
+  background: #342d3f;
+  color: #fffaf2;
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 13px;
+  line-height: 1.75;
+  tab-size: 4;
+}
+
+.design-code-warning {
+  margin-top: 13px;
+  border: 1px solid #f1d8cc;
+  background: #fff1e9;
+  color: #815542;
+}
+
+.design-constraints {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 9px;
+  margin: 15px 0;
+  padding: 0;
+  list-style: none;
+}
+
+.design-constraints li {
+  display: grid;
+  min-height: 42px;
+  place-items: center;
+  padding: 7px;
+  border: 1px solid #eee7f5;
+  border-radius: 12px;
+  background: #faf7ff;
+  color: #705a8c;
+  font-size: 11px;
+  font-weight: 800;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 620px) {
+  .design-lesson-content {
+    width: calc(100% - 36px);
+    gap: 13px;
+    padding: 26px 0 48px;
+  }
+
+  .design-story {
+    padding: 20px;
+  }
+
+  .design-story p,
+  .design-lesson > p,
+  .design-code-group > p {
+    font-size: 13px;
+  }
+
+  .design-lesson {
+    padding: 20px;
+    border-radius: 18px;
+  }
+
+  .design-lesson-heading {
+    grid-template-columns: 34px minmax(0, 1fr);
+    gap: 9px;
+  }
+
+  .design-lesson-number {
+    width: 34px;
+    height: 34px;
+    border-radius: 12px;
+  }
+
+  .design-code-group {
+    padding: 15px;
+  }
+
+  .design-code {
+    padding: 14px;
+    font-size: 11px;
+  }
+
+  .design-constraints {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

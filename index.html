@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fffaf2">
+  <meta name="description" content="Explora el diseño, las consultas y los problemas avanzados de bases de datos.">
+  <title>Manejo y Gestión DB</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#inicio" aria-label="Manejo y Gestión DB, ir al inicio">
+        <img class="brand-mascot" src="mascota-sql.svg" alt="" aria-hidden="true">
+        <span>Manejo y <span class="brand-accent">Gestión DB</span></span>
+      </a>
+
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a href="#diseno">Diseño y creación</a>
+        <a href="#consultas">Consultas</a>
+        <a href="#problemas">Problemas avanzados</a>
+      </nav>
+
+      <a class="header-link" href="#explorar">Vamos a explorar <span aria-hidden="true">↓</span></a>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-decoration hero-decoration-one" aria-hidden="true"></div>
+      <div class="hero-decoration hero-decoration-two" aria-hidden="true"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> APRENDE A TU RITMO</p>
+        <h1 id="hero-title">Los datos pueden ser más fáciles <span>de lo que imaginas.</span></h1>
+        <p class="hero-description">
+          Explora las bases de datos paso a paso. Aprende cómo se organizan, cómo hacerles preguntas y cómo resolver retos interesantes.
+        </p>
+        <a class="primary-button" href="#explorar">Conoce los temas <span aria-hidden="true">↓</span></a>
+        <div class="hero-note"><span class="note-sparkle" aria-hidden="true">✦</span> SIN PRISAS, PASO A PASO</div>
+      </div>
+      <div class="hero-art">
+        <div class="mascot-stage" tabindex="0" role="group" aria-describedby="mascot-message" aria-label="Mascota SQL. Pasa el cursor o selecciónala para recibir un saludo.">
+          <div class="mascot-speech" id="mascot-message">
+            <span class="speech-greeting">¡Hola!</span>
+            <p>¿Quieres aprender bases de datos? Te lo enseñaré de manera sencilla con los siguientes pasos.</p>
+          </div>
+          <span class="mascot-sparkle mascot-sparkle-one" aria-hidden="true">✦</span>
+          <span class="mascot-sparkle mascot-sparkle-two" aria-hidden="true">✧</span>
+          <img class="hero-mascot" src="mascota-sql.svg" alt="La mascota SQL, un simpático cilindro de base de datos que te guiará por la página.">
+          <span class="mascot-caption" aria-hidden="true">¡Tu guía para aprender bases de datos!</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="explore-section" id="explorar" aria-labelledby="explore-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow section-eyebrow">UN TEMA A LA VEZ</p>
+            <h2 id="explore-title">¿Qué te gustaría descubrir<span class="heading-period">?</span></h2>
+        </div>
+          <p class="section-intro">No necesitas saberlo todo para empezar. Elige un tema y vamos aprendiendo juntos.</p>
+      </div>
+
+      <div class="topic-grid">
+        <a class="topic-card topic-card-design" id="diseno" href="diseno/index.html">
+          <div class="card-topline"><span class="card-number">01</span><span class="card-tag">EMPECEMOS POR AQUÍ</span></div>
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none">
+              <ellipse cx="24" cy="12" rx="14" ry="6" />
+              <path d="M10 12v11c0 3.3 6.3 6 14 6s14-2.7 14-6V12M10 23v11c0 3.3 6.3 6 14 6s14-2.7 14-6V23" />
+              <path d="M10 17c0 3.3 6.3 6 14 6s14-2.7 14-6" />
+            </svg>
+          </div>
+          <h3>Diseño y creación<br>de una base de datos</h3>
+          <p>Descubre cómo organizar información para que sea fácil de guardar, encontrar y entender.</p>
+          <span class="card-link">Explorar sección <span aria-hidden="true">↗</span></span>
+          <span class="card-glow" aria-hidden="true"></span>
+        </a>
+
+        <a class="topic-card topic-card-queries" id="consultas" href="consultas/index.html">
+          <div class="card-topline"><span class="card-number">02</span><span class="card-tag">HAGAMOS PREGUNTAS</span></div>
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none">
+              <path d="M19 11 8 24l11 13M29 11l11 13-11 13M27 7l-6 34" />
+            </svg>
+          </div>
+          <h3>Consultas a<br>bases de datos</h3>
+          <p>Aprende a pedirle a una base de datos justo la información que necesitas.</p>
+          <span class="card-link">Explorar sección <span aria-hidden="true">↗</span></span>
+          <span class="card-glow" aria-hidden="true"></span>
+        </a>
+
+        <a class="topic-card topic-card-advanced" id="problemas" href="problemas-avanzados/index.html">
+          <div class="card-topline"><span class="card-number">03</span><span class="card-tag">UN RETO MÁS</span></div>
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none">
+              <path d="M24 6 42 38H6L24 6Z" />
+              <path d="M24 18v9M24 32h.02" />
+            </svg>
+          </div>
+          <h3>Problemas avanzados<br>de bases de datos</h3>
+          <p>Cuando estés listo, pon a prueba lo aprendido con situaciones más desafiantes.</p>
+          <span class="card-link">Explorar sección <span aria-hidden="true">↗</span></span>
+          <span class="card-glow" aria-hidden="true"></span>
+        </a>
+      </div>
+    </section>
+
+    <section class="closing-banner" aria-label="Invitación a explorar">
+      <span class="banner-orb banner-orb-one" aria-hidden="true">✳</span>
+      <span class="banner-orb banner-orb-two" aria-hidden="true">✿</span>
+      <p class="eyebrow">CURIOSIDAD BIENVENIDA</p>
+      <h2>Todo gran aprendizaje<br><span>empieza con un primer paso.</span></h2>
+      <a class="banner-link" href="#diseno">Empieza por lo básico <span aria-hidden="true">→</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#inicio" aria-label="Manejo y Gestión DB, volver al inicio">
+      <img class="brand-mascot" src="mascota-sql.svg" alt="" aria-hidden="true">
+      <span>Manejo y <span class="brand-accent">Gestión DB</span></span>
+    </a>
+    <p>Aprende sobre bases de datos a tu ritmo.</p>
+    <span class="footer-copy">© 2026 Manejo y Gestión DB · Aprende a tu ritmo</span>
+  </footer>
+</body>
+</html>
