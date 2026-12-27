@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="430" viewBox="0 0 620 430" role="img" aria-labelledby="title description">
+  <title id="title">Una tienda organizada con una base de datos</title>
+  <desc id="description">Una tienda de abarrotes con cajas y productos se conecta con una base de datos que representa productos, ventas, ingresos y gastos.</desc>
+  <defs>
+    <linearGradient id="storefront" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fffdf8"/>
+      <stop offset="1" stop-color="#f8efe2"/>
+    </linearGradient>
+    <linearGradient id="database" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#75b899"/>
+      <stop offset="1" stop-color="#4f8d77"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M1 1 9 5 1 9" fill="none" stroke="#8062b5" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+    </marker>
+  </defs>
+
+  <rect x="7" y="7" width="606" height="416" rx="28" fill="#fffaf2"/>
+  <circle cx="87" cy="84" r="37" fill="#fbe4cb"/>
+  <circle cx="538" cy="89" r="27" fill="#e6efdf"/>
+  <path d="M33 337c87-29 147-21 221 1 68 20 145 22 329-14v71H33Z" fill="#f3eddf"/>
+
+  <g stroke="#443d4a" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M55 155h246v179H55z" fill="url(#storefront)" stroke-width="5"/>
+    <path d="m43 157 27-66h216l27 66Z" fill="#f3a166" stroke-width="5"/>
+    <path d="M70 93h35l-4 62H45ZM124 93h36v62h-36ZM178 93h36l5 62h-39ZM232 93h37l13 62h-40Z" fill="#fff4e8" stroke="none"/>
+    <path d="m43 157 27-66h216l27 66Z" fill="none" stroke="#443d4a" stroke-width="5"/>
+    <path d="M58 157h243" fill="none" stroke-width="5"/>
+    <path d="M106 183h142v37H106z" fill="#f5e8c9" stroke-width="4"/>
+    <text x="177" y="207" fill="#51485a" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="800" text-anchor="middle" stroke="none">MI TIENDA</text>
+    <path d="M80 239h95v95H80zM190 239h94v95h-94z" fill="#e4f0e2" stroke-width="4"/>
+    <path d="M128 239v95M237 239v95" fill="none" stroke-width="3"/>
+    <path d="M93 272h67M202 272h69M93 302h67M202 302h69" fill="none" stroke="#443d4a" stroke-width="3"/>
+    <rect x="99" y="252" width="17" height="17" rx="4" fill="#f3a166" stroke-width="3"/>
+    <rect x="137" y="252" width="17" height="17" rx="4" fill="#9abb6d" stroke-width="3"/>
+    <rect x="208" y="252" width="17" height="17" rx="4" fill="#a88bd0" stroke-width="3"/>
+    <rect x="246" y="252" width="17" height="17" rx="4" fill="#e47a68" stroke-width="3"/>
+    <path d="M62 334h232" fill="none" stroke-width="5"/>
+  </g>
+
+  <g fill="#fff" stroke="#8062b5" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+    <path d="M326 183h78" fill="none" stroke-dasharray="7 8" marker-end="url(#arrow)"/>
+    <path d="M326 219h78" fill="none" stroke-dasharray="7 8" marker-end="url(#arrow)"/>
+  </g>
+  <text x="365" y="160" fill="#706876" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="800" text-anchor="middle">DATOS</text>
+
+  <g stroke="#443d4a" stroke-linejoin="round" stroke-width="4">
+    <path d="M420 145c0-16 34-29 76-29s76 13 76 29v139c0 16-34 29-76 29s-76-13-76-29V145Z" fill="url(#database)"/>
+    <ellipse cx="496" cy="145" rx="76" ry="29" fill="#a4d0b1"/>
+    <path d="M420 192c0 16 34 29 76 29s76-13 76-29M420 238c0 16 34 29 76 29s76-13 76-29" fill="none"/>
+  </g>
+  <text x="496" y="177" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="800" text-anchor="middle">BASE DE</text>
+  <text x="496" y="199" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="800" text-anchor="middle">DATOS</text>
+
+  <g font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="800" text-anchor="middle">
+    <rect x="49" y="361" width="118" height="35" rx="17" fill="#eaf3ec"/>
+    <text x="108" y="383" fill="#4f806b">ENTRADAS</text>
+    <rect x="178" y="361" width="93" height="35" rx="17" fill="#fff0e2"/>
+    <text x="224" y="383" fill="#a85d43">SALIDAS</text>
+    <rect x="282" y="361" width="111" height="35" rx="17" fill="#f1eafb"/>
+    <text x="337" y="383" fill="#705a8c">INGRESOS</text>
+    <rect x="404" y="361" width="93" height="35" rx="17" fill="#fbe9e5"/>
+    <text x="450" y="383" fill="#a85d43">GASTOS</text>
+  </g>
+</svg>

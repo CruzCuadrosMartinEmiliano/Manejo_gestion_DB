@@ -1,3 +1,8 @@
+.lesson-design {
+  --lesson-accent: #8062b5;
+  --lesson-surface: #f2ecfb;
+}
+
 .design-lesson-content {
   display: grid;
   width: min(940px, calc(100% - 64px));
@@ -20,6 +25,65 @@
   color: #665c68;
 }
 
+.design-story-copy {
+  min-width: 0;
+}
+
+.design-story-kicker {
+  margin: 0 0 9px;
+  color: #568e78;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.1px;
+}
+
+.design-story h2 {
+  margin: 0 0 14px;
+  color: #443d4a;
+  font-family: var(--font-display);
+  font-size: clamp(23px, 3vw, 31px);
+  font-weight: 800;
+  letter-spacing: -0.8px;
+  line-height: 1.2;
+}
+
+.design-story-copy > p:not(.design-story-kicker) {
+  margin: 12px 0 0;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.design-story-copy .design-story-takeaway {
+  padding: 12px 14px;
+  border-left: 3px solid #568e78;
+  border-radius: 0 12px 12px 0;
+  background: rgba(255, 255, 255, 0.68);
+  color: #51485a;
+}
+
+.design-story-figure {
+  min-width: 0;
+  margin: 0;
+  padding: 13px;
+  border: 1px solid rgba(86, 142, 120, 0.16);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.72);
+}
+
+.design-story-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.design-story-figure figcaption {
+  margin-top: 7px;
+  color: #706876;
+  font-size: 11px;
+  line-height: 1.5;
+  text-align: center;
+}
+
 .design-story p,
 .design-lesson > p,
 .design-code-group > p {
@@ -31,6 +95,11 @@
 .design-lesson {
   padding: clamp(22px, 4vw, 36px);
   color: #6d6671;
+}
+
+.design-lesson > .lesson-navigation {
+  width: 100%;
+  margin: 18px 0 0;
 }
 
 .design-lesson-heading {
@@ -143,6 +212,10 @@
 
   .design-story {
     padding: 20px;
+  }
+
+  .design-story h2 {
+    font-size: 24px;
   }
 
   .design-story p,

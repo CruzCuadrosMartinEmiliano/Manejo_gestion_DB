@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fffaf2">
+  <meta name="description" content="Aprende cómo se guardan y organizan los datos en una base de datos.">
+  <title>Bases de datos | Manejo y Gestión DB</title>
+  <link rel="icon" type="image/svg+xml" href="../../mascota-sql.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../styles.css">
+  <link rel="stylesheet" href="../../secciones.css">
+  <link rel="stylesheet" href="../css/diseno-leccion.css">
+  <link rel="stylesheet" href="css/bases-de-datos.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../../index.html#inicio" aria-label="Manejo y Gestión DB, ir al inicio">
+        <img class="brand-mascot" src="../../mascota-sql.svg" alt="" aria-hidden="true">
+        <span>Manejo y <span class="brand-accent">Gestión DB</span></span>
+      </a>
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a href="../../index.html#aprendizaje" aria-current="page">Aprender</a>
+        <a href="../../index.html#practica">Explorar SQL</a>
+        <a href="../../index.html#progreso">Mi progreso</a>
+      </nav>
+      <a class="header-link" href="../../index.html#inicio">Ir a la portada <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main class="lesson-page lesson-design lesson-topic-bases">
+    <section class="lesson-hero" aria-labelledby="lesson-title">
+      <div class="lesson-hero-copy">
+        <a class="lesson-back" href="../../index.html#aprendizaje"><span aria-hidden="true">←</span> Todos los temas</a>
+        <p class="lesson-kicker">DISEÑO Y CREACIÓN · LECCIONES 01 Y 02</p>
+        <h1 id="lesson-title">Explora las <span>bases de datos.</span></h1>
+        <p class="lesson-description">Aprende cómo se guardan y organizan los datos para encontrarlos fácilmente.</p>
+        <a class="lesson-cta" href="#lesson-one-title">Comenzar la lección <span aria-hidden="true">↓</span></a>
+      </div>
+      <aside class="lesson-guide" aria-label="Mensaje de la mascota SQL">
+        <img src="../../mascota-sql.svg" alt="La mascota SQL te acompaña en esta ruta.">
+        <p class="lesson-guide-bubble">¡Vamos a organizar los datos de tu tienda!</p>
+      </aside>
+    </section>
+
+    <div class="design-lesson-content">
+      <section class="design-story" aria-labelledby="store-story-title">
+        <div class="design-story-copy">
+          <p class="design-story-kicker">EL CASO QUE NOS ACOMPAÑARÁ</p>
+          <h2 id="store-story-title">Una tienda también necesita ordenar sus datos.</h2>
+          <p>Imagina que queremos crear una aplicación para administrar una tienda de abarrotes. Cada día llegan productos, se venden otros y hay ingresos y gastos que conviene registrar.</p>
+          <p>Al principio, un cuaderno o una hoja de Excel pueden ayudar. Pero cuando la información crece, puede ser más difícil mantenerla ordenada y responder preguntas como: ¿qué productos quedan?, ¿qué se vendió?, ¿cuánto ingresó o se gastó?</p>
+          <p>Una base de datos permite guardar esa información de forma organizada y relacionarla para que una aplicación pueda consultarla y actualizarla. Este ejemplo será el hilo conductor de las lecciones: aprenderemos, paso a paso, a estructurar los datos de la tienda y a consultarlos con SQL.</p>
+          <p class="design-story-takeaway"><strong>La idea clave:</strong> organizar los datos ayuda a convertirlos en respuestas útiles para la tienda.</p>
+        </div>
+        <figure class="design-story-figure">
+          <img src="img/tienda-abarrotes.svg" alt="Ilustración de una tienda conectada a una base de datos que organiza productos, ventas, ingresos y gastos.">
+          <figcaption>De la actividad diaria de la tienda a información organizada.</figcaption>
+        </figure>
+      </section>
+
+      <section class="design-lesson" aria-labelledby="lesson-one-title">
+        <div class="design-lesson-heading">
+          <span class="design-lesson-number" aria-hidden="true">01</span>
+          <h2 id="lesson-one-title">Como primera lección:</h2>
+        </div>
+        <p>1- lo primero que debes que hacer es crear una base de datos, que es una base de datos?, una base de datos sirve para gestionar y organizar datos y relacionarlos entre si, las bases de datos se dividen en 2 que son muy importantes pero que en este apartado solo hablare de la mas común, Relacional y No Relacional, por el momento solo hablare del concepto, ya mas adelante profundizare mas en el tema.</p>
+
+        <div class="design-code-group">
+          <h3>Creación:</h3>
+          <p>El comando que se utiliza para la creación de una base de datos es el siguiente:</p>
+          <pre class="design-code"><code>CREATE DATABASE 'mercado';</code></pre>
+          <p>una ves creada la base de datos para usarla tendremos que colocar el comando:</p>
+          <pre class="design-code"><code>use mercado;</code></pre>
+        </div>
+
+        <nav class="lesson-navigation" aria-label="Navegación entre lecciones">
+          <a class="lesson-next" href="#lesson-two-title" aria-label="Siguiente lección: Entidad y atributos">
+            <span class="lesson-next-label">SIGUIENTE LECCIÓN · 02</span>
+            <strong>Entidad y atributos</strong>
+            <span class="lesson-next-arrow" aria-hidden="true">→</span>
+          </a>
+        </nav>
+      </section>
+
+      <section class="design-lesson" aria-labelledby="lesson-two-title">
+        <div class="design-lesson-heading">
+          <span class="design-lesson-number" aria-hidden="true">02</span>
+          <h2 id="lesson-two-title">Segunda lección:</h2>
+        </div>
+        <p>Una vez creada la base de datos, podemos organizar la información en tablas. Una <strong>entidad</strong> es aquello sobre lo que queremos guardar datos; en este ejemplo, un producto. Sus <strong>atributos</strong> son las características que queremos registrar.</p>
+        <p>De un producto podríamos guardar su nombre, precio, código de barras, categoría y stock. También necesitamos un identificador único, por ejemplo <code>id_producto</code>, para distinguirlo de los demás productos.</p>
+        <p>Con esos atributos podemos hacer un primer esquema de la tabla:</p>
+
+        <div class="design-code-group">
+          <h3>Borrador de columnas (todavía no es SQL ejecutable):</h3>
+          <pre class="design-code"><code>producto
+  id_producto
+  nombre
+  precio
+  sku
+  stock</code></pre>
+          <p>Para crear esta tabla en MySQL todavía debemos indicar el tipo de dato de cada columna. Lo haremos en la siguiente lección.</p>
+        </div>
+
+        <p>Ya identificamos qué información podría contener la tabla, pero aún no la hemos creado en MySQL. Además, una tabla puede eliminarse junto con todas sus filas mediante el comando <code>DROP TABLE</code>:</p>
+        <pre class="design-code design-code-warning"><code>DROP TABLE producto;</code></pre>
+        <p>Este comando solo funciona si la tabla existe y elimina tanto su estructura como los datos que contiene. No lo ejecutes si necesitas conservar la tabla o sus filas.</p>
+
+        <div class="lesson-question">
+          <p>Ahora, ¿qué sucede si parametrizaste algún dato mal de las tablas de mi base de datos?</p>
+          <a class="lesson-next" href="../parametrizar-tablas/index.html" aria-label="Siguiente lección: Parametrizar tus tablas">
+            <span class="lesson-next-label">SIGUIENTE LECCIÓN · 03</span>
+            <strong>Parametrizar tus tablas</strong>
+            <span class="lesson-next-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="../../index.html#inicio" aria-label="Manejo y Gestión DB, volver al inicio">
+      <img class="brand-mascot" src="../../mascota-sql.svg" alt="" aria-hidden="true">
+      <span>Manejo y <span class="brand-accent">Gestión DB</span></span>
+    </a>
+    <p>Aprende sobre bases de datos a tu ritmo.</p>
+    <span class="footer-copy">© 2026 Manejo y Gestión DB · Aprende a tu ritmo</span>
+  </footer>
+</body>
+</html>

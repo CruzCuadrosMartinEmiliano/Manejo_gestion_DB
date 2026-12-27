@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fffaf2">
+  <meta name="description" content="Aprende a modificar la estructura de una tabla existente con ALTER TABLE.">
+  <title>ALTER TABLE | Manejo y Gestión DB</title>
+  <link rel="icon" type="image/svg+xml" href="../../mascota-sql.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../styles.css">
+  <link rel="stylesheet" href="../../secciones.css">
+  <link rel="stylesheet" href="../css/diseno-leccion.css">
+  <link rel="stylesheet" href="css/alter-table.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../../index.html#inicio" aria-label="Manejo y Gestión DB, ir al inicio">
+        <img class="brand-mascot" src="../../mascota-sql.svg" alt="" aria-hidden="true">
+        <span>Manejo y <span class="brand-accent">Gestión DB</span></span>
+      </a>
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a href="../../index.html#aprendizaje" aria-current="page">Aprender</a>
+        <a href="../../index.html#practica">Explorar SQL</a>
+        <a href="../../index.html#progreso">Mi progreso</a>
+      </nav>
+      <a class="header-link" href="../../index.html#inicio">Ir a la portada <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main class="lesson-page lesson-design lesson-topic-alter">
+    <section class="lesson-hero" aria-labelledby="lesson-title">
+      <div class="lesson-hero-copy">
+        <a class="lesson-back" href="../../index.html#aprendizaje"><span aria-hidden="true">←</span> Todos los temas</a>
+        <p class="lesson-kicker">DISEÑO Y CREACIÓN · LECCIÓN 04</p>
+        <h1 id="lesson-title">Modifica tus tablas con <span>ALTER TABLE.</span></h1>
+        <p class="lesson-description">Si necesitas cambiar una tabla que ya existe, puedes ajustar su estructura sin borrar toda la tabla.</p>
+        <a class="lesson-cta" href="#alter-table-title">Comenzar la lección <span aria-hidden="true">↓</span></a>
+      </div>
+      <aside class="lesson-guide" aria-label="Mensaje de la mascota SQL">
+        <img src="../../mascota-sql.svg" alt="La mascota SQL te acompaña en esta ruta.">
+        <p class="lesson-guide-bubble">¡Podemos ajustar la tabla sin empezar de nuevo!</p>
+      </aside>
+    </section>
+
+    <div class="design-lesson-content">
+      <section class="design-lesson" aria-labelledby="alter-table-title">
+        <div class="design-lesson-heading">
+          <span class="design-lesson-number" aria-hidden="true">04</span>
+          <h2 id="alter-table-title">¿Qué hace ALTER TABLE?</h2>
+        </div>
+        <div class="design-code-group alter-table-overview">
+          <h3>Pero, ¿qué ha pasado?</h3>
+          <p>¡Se me olvidó agregar una columna para categorizar cada producto y, aún más importante, el precio no puede ser únicamente un valor entero! ¿Qué voy a hacer?</p>
+          <p>¡Bien, esto es muy fácil de solucionar! Cuando llegas a tener alguno de estos inconvenientes, puedes agregar una columna, cambiar el tipo de dato de una columna e incluso renombrarla si te llegaste a equivocar.</p>
+          <p><code>ALTER TABLE</code> permite hacer estos cambios en una tabla que ya existe. El orden general es escribir el comando, el nombre de la tabla y después la operación con la información que necesita. Esta plantilla muestra la idea, no es un comando para ejecutar literalmente:</p>
+          <pre class="design-code"><code>ALTER TABLE nombre_tabla
+operacion_y_argumentos;</code></pre>
+          <p>Después indicas qué quieres realizar. La información que sigue depende de la operación:</p>
+          <ul class="alter-table-operations">
+            <li><strong><code>ADD COLUMN</code></strong><span>Agrega una columna indicando su nombre y tipo de dato.</span></li>
+            <li><strong><code>MODIFY COLUMN</code></strong><span>Cambia el tipo de dato o las restricciones de una columna existente.</span></li>
+            <li><strong><code>RENAME COLUMN</code></strong><span>Renombra una columna indicando el nombre anterior y el nuevo.</span></li>
+            <li><strong><code>DROP COLUMN</code></strong><span>Elimina una columna y los valores que contenía.</span></li>
+          </ul>
+          <p>Un detalle importante: en MySQL, <code>DELETE COLUMN</code> no es válido. <code>DELETE</code> elimina filas; para quitar una columna se usa <code>DROP COLUMN</code>.</p>
+        </div>
+
+        <div class="design-code-group">
+          <h3>Agregar una columna:</h3>
+          <pre class="design-code"><code>ALTER TABLE producto
+ADD COLUMN categoria VARCHAR(50);</code></pre>
+          <p>Esta instrucción agrega la columna <code>categoria</code> a la tabla <code>producto</code>.</p>
+        </div>
+
+        <div class="design-code-group">
+          <h3>Cambiar el tipo de dato de una columna:</h3>
+          <pre class="design-code"><code>ALTER TABLE producto
+MODIFY COLUMN precio DOUBLE NOT NULL;</code></pre>
+          <p>Esta instrucción cambia <code>precio</code> de <code>INT</code> a <code>DOUBLE</code>, para que la columna pueda guardar valores con decimales. Se conserva la restricción <code>NOT NULL</code>.</p>
+          <p><strong>Nota:</strong> <code>DOUBLE</code> almacena números aproximados. Para valores monetarios en una aplicación real suele preferirse <code>DECIMAL</code>; aquí usamos <code>DOUBLE</code> como ejemplo de cambio de tipo con <code>ALTER TABLE</code>.</p>
+        </div>
+
+        <div class="design-code-group">
+          <h3>Cambiar el nombre de una columna:</h3>
+          <pre class="design-code"><code>ALTER TABLE producto
+RENAME COLUMN sku TO codigo_producto;</code></pre>
+          <p>En MySQL 8.0 o posterior, <code>RENAME COLUMN</code> cambia el nombre de <code>sku</code> a <code>codigo_producto</code> y conserva los valores de la columna.</p>
+        </div>
+
+        <div class="design-code-group design-code-warning">
+          <h3>Eliminar una columna:</h3>
+          <pre class="design-code"><code>ALTER TABLE producto
+DROP COLUMN categoria;</code></pre>
+          <p>En MySQL se usa <code>DROP COLUMN</code> para quitar una columna y los valores que contenía. <code>DELETE COLUMN</code> no es la sintaxis válida; <code>DELETE</code> se usa para eliminar filas, no columnas. Revisa tus datos antes de ejecutar <code>DROP COLUMN</code>.</p>
+        </div>
+
+        <p class="alter-table-note"><strong>Recuerda:</strong> <code>ALTER TABLE</code> modifica una tabla. <code>DROP TABLE</code>, en cambio, elimina la tabla completa junto con sus filas. Practica primero con una base de datos de prueba y conserva una copia de seguridad.</p>
+      </section>
+    </div>
+
+    <nav class="lesson-navigation" aria-label="Navegación entre lecciones">
+      <a class="lesson-next" href="../../consultas/insert-update-delete/index.html" aria-label="Siguiente lección: INSERT, UPDATE y DELETE">
+        <span class="lesson-next-label">SIGUIENTE LECCIÓN · 05</span>
+        <strong>INSERT, UPDATE y DELETE</strong>
+        <span class="lesson-next-arrow" aria-hidden="true">→</span>
+      </a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="../../index.html#inicio" aria-label="Manejo y Gestión DB, volver al inicio">
+      <img class="brand-mascot" src="../../mascota-sql.svg" alt="" aria-hidden="true">
+      <span>Manejo y <span class="brand-accent">Gestión DB</span></span>
+    </a>
+    <p>Aprende sobre bases de datos a tu ritmo.</p>
+    <span class="footer-copy">© 2026 Manejo y Gestión DB · Aprende a tu ritmo</span>
+  </footer>
+</body>
+</html>

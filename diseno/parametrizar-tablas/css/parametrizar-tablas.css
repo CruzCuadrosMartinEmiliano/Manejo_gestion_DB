@@ -1,0 +1,36 @@
+.lesson-topic-parametrizar {
+  --lesson-accent: #568e78;
+  --lesson-surface: #eaf3ec;
+}
+
+.design-rule-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin: 15px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.design-rule-list li {
+  display: grid;
+  gap: 5px;
+  padding: 14px;
+  border: 1px solid #eee7f5;
+  border-radius: 14px;
+  background: #faf7ff;
+  color: #6d6671;
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.design-rule-list strong {
+  color: #705a8c;
+  font-size: 12px;
+}
+
+@media (max-width: 620px) {
+  .design-rule-list {
+    grid-template-columns: 1fr;
+  }
+}

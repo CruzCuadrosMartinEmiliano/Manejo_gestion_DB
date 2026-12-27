@@ -12,6 +12,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../styles.css">
   <link rel="stylesheet" href="../secciones.css">
+  <link rel="stylesheet" href="css/consultas.css">
 </head>
 <body>
   <header class="site-header">
@@ -21,29 +22,131 @@
         <span>Manejo y <span class="brand-accent">Gestión DB</span></span>
       </a>
       <nav class="site-nav" aria-label="Navegación principal">
-        <a href="../index.html#diseno">Diseño y creación</a>
-        <a href="../index.html#consultas" aria-current="page">Consultas</a>
-        <a href="../index.html#problemas">Problemas avanzados</a>
+        <a href="../index.html#aprendizaje" aria-current="page">Aprender</a>
+        <a href="../index.html#practica">Explorar SQL</a>
+        <a href="../index.html#progreso">Mi progreso</a>
       </nav>
-      <a class="header-link" href="../index.html#explorar">Todos los temas <span aria-hidden="true">↗</span></a>
+      <a class="header-link" href="../index.html#inicio">Ir a la portada <span aria-hidden="true">↗</span></a>
     </div>
   </header>
 
   <main class="lesson-page lesson-queries">
     <section class="lesson-hero" aria-labelledby="lesson-title">
       <div class="lesson-hero-copy">
-        <a class="lesson-back" href="../index.html#explorar"><span aria-hidden="true">←</span> Todos los temas</a>
+        <a class="lesson-back" href="../index.html#aprendizaje"><span aria-hidden="true">←</span> Todos los temas</a>
         <p class="lesson-kicker">RUTA 02 · HAZ PREGUNTAS</p>
         <h1 id="lesson-title">Pregúntale a tus <span>datos.</span></h1>
         <p class="lesson-description">Con una consulta puedes buscar, ordenar y combinar información. Aprende a pedir justo lo que necesitas, una instrucción a la vez.</p>
-        <a class="lesson-cta" href="../index.html#explorar">Explorar otros temas <span aria-hidden="true">↓</span></a>
+        <a class="lesson-cta" href="#consultas-lecciones">Ver las lecciones <span aria-hidden="true">↓</span></a>
       </div>
       <aside class="lesson-guide" aria-label="Mensaje de la mascota SQL">
         <img src="../mascota-sql.svg" alt="La mascota SQL te acompaña en esta ruta.">
-        <p class="lesson-guide-bubble">¡Pregunta sin miedo! Los datos tienen respuestas.</p>
+        <p class="lesson-guide-bubble">¡Hay muchas formas de preguntarle a tus datos!</p>
       </aside>
     </section>
 
+    <section class="queries-example" aria-labelledby="queries-example-title">
+      <div class="queries-example-copy">
+        <p class="queries-eyebrow">UNA PRIMERA PREGUNTA</p>
+        <h2 id="queries-example-title">¿Qué productos hay en mi tabla?</h2>
+        <p>Con esta consulta pedimos todas las columnas y todas las filas guardadas en <code>producto</code>.</p>
+        <p class="queries-static-note">Es un ejemplo visual: esta página no se conecta a una base de datos ni ejecuta SQL.</p>
+      </div>
+      <pre class="queries-example-code" aria-label="Ejemplo de consulta SQL"><code>SELECT * FROM producto;</code></pre>
+    </section>
+
+    <section class="queries-curriculum" id="consultas-lecciones" aria-labelledby="queries-curriculum-title">
+      <div class="queries-curriculum-heading">
+        <div>
+          <p class="queries-eyebrow">UNA RUTA LARGA, PASO A PASO</p>
+          <h2 id="queries-curriculum-title">Elige qué quieres preguntarle a tus datos</h2>
+        </div>
+        <p>Las consultas SQL tienen muchos caminos. Vamos a recorrerlos en orden, una lección a la vez.</p>
+      </div>
+
+      <div class="queries-card-grid">
+        <a class="queries-card" href="select/index.html">
+          <span class="queries-card-number">01</span>
+          <span class="queries-card-copy"><strong>SELECT DISTINCT</strong><span>Obtén resultados sin valores repetidos.</span></span>
+          <span class="queries-card-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="queries-card" href="where/index.html">
+          <span class="queries-card-number">02</span>
+          <span class="queries-card-copy"><strong>WHERE</strong><span>Filtra filas según una condición.</span></span>
+          <span class="queries-card-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="queries-card" href="order-by/index.html">
+          <span class="queries-card-number">03</span>
+          <span class="queries-card-copy"><strong>ORDER BY</strong><span>Ordena los resultados de una consulta.</span></span>
+          <span class="queries-card-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="queries-card" href="like/index.html">
+          <span class="queries-card-number">04</span>
+          <span class="queries-card-copy"><strong>LIKE</strong><span>Busca texto que coincida con un patrón.</span></span>
+          <span class="queries-card-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="queries-card" href="and-not-or/index.html">
+          <span class="queries-card-number">05</span>
+          <span class="queries-card-copy"><strong>AND, NOT y OR</strong><span>Combina condiciones para precisar una búsqueda.</span></span>
+          <span class="queries-card-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="queries-card" href="limit/index.html">
+          <span class="queries-card-number">06</span>
+          <span class="queries-card-copy"><strong>LIMIT</strong><span>Limita cuántas filas devuelve la consulta.</span></span>
+          <span class="queries-card-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="queries-card" href="null/index.html">
+          <span class="queries-card-number">07</span>
+          <span class="queries-card-copy"><strong>NULL</strong><span>Identifica valores que no están definidos.</span></span>
+          <span class="queries-card-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="queries-card" href="min-max/index.html">
+          <span class="queries-card-number">08</span>
+          <span class="queries-card-copy"><strong>MIN y MAX</strong><span>Encuentra el valor menor y el mayor.</span></span>
+          <span class="queries-card-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="queries-card" href="count-sum-avg/index.html">
+          <span class="queries-card-number">09</span>
+          <span class="queries-card-copy"><strong>COUNT, SUM y AVG</strong><span>Cuenta, suma y calcula promedios.</span></span>
+          <span class="queries-card-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="queries-card" href="in/index.html">
+          <span class="queries-card-number">10</span>
+          <span class="queries-card-copy"><strong>IN</strong><span>Comprueba si un valor pertenece a una lista.</span></span>
+          <span class="queries-card-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="queries-card" href="between/index.html">
+          <span class="queries-card-number">11</span>
+          <span class="queries-card-copy"><strong>BETWEEN</strong><span>Busca valores dentro de un intervalo.</span></span>
+          <span class="queries-card-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="queries-card" href="alias/index.html">
+          <span class="queries-card-number">12</span>
+          <span class="queries-card-copy"><strong>ALIAS</strong><span>Asigna nombres temporales a columnas o tablas.</span></span>
+          <span class="queries-card-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="queries-card" href="concat/index.html">
+          <span class="queries-card-number">13</span>
+          <span class="queries-card-copy"><strong>CONCAT</strong><span>Une textos en un mismo resultado.</span></span>
+          <span class="queries-card-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="queries-card" href="group-by/index.html">
+          <span class="queries-card-number">14</span>
+          <span class="queries-card-copy"><strong>GROUP BY</strong><span>Agrupa filas para resumir la información.</span></span>
+          <span class="queries-card-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="queries-card" href="having/index.html">
+          <span class="queries-card-number">15</span>
+          <span class="queries-card-copy"><strong>HAVING</strong><span>Filtra los grupos creados con GROUP BY.</span></span>
+          <span class="queries-card-arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="queries-card" href="case/index.html">
+          <span class="queries-card-number">16</span>
+          <span class="queries-card-copy"><strong>CASE</strong><span>Devuelve resultados según distintas condiciones.</span></span>
+          <span class="queries-card-arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">

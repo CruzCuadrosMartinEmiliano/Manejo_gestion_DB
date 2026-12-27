@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fffaf2">
+  <meta name="description" content="Conoce las instrucciones SQL para agregar, cambiar y quitar registros.">
+  <title>INSERT, UPDATE y DELETE | Manejo y Gestión DB</title>
+  <link rel="icon" type="image/svg+xml" href="../../mascota-sql.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../styles.css">
+  <link rel="stylesheet" href="../../secciones.css">
+  <link rel="stylesheet" href="css/insert-update-delete.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../../index.html#inicio" aria-label="Manejo y Gestión DB, ir al inicio">
+        <img class="brand-mascot" src="../../mascota-sql.svg" alt="" aria-hidden="true">
+        <span>Manejo y <span class="brand-accent">Gestión DB</span></span>
+      </a>
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a href="../../index.html#aprendizaje" aria-current="page">Aprender</a>
+        <a href="../../index.html#practica">Explorar SQL</a>
+        <a href="../../index.html#progreso">Mi progreso</a>
+      </nav>
+      <a class="header-link" href="../../index.html#inicio">Ir a la portada <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main class="lesson-page lesson-topic lesson-topic-modificacion">
+    <section class="lesson-hero" aria-labelledby="lesson-title">
+      <div class="lesson-hero-copy">
+        <a class="lesson-back" href="../../index.html#aprendizaje"><span aria-hidden="true">←</span> Todos los temas</a>
+        <p class="lesson-kicker">CONSULTAS · LECCIÓN 05</p>
+        <h1 id="lesson-title">INSERT, UPDATE <span>y DELETE.</span></h1>
+        <p class="lesson-description">Descubre las instrucciones para agregar, cambiar y quitar registros.</p>
+        <a class="lesson-cta" href="#crud-start">Comenzar la lección <span aria-hidden="true">↓</span></a>
+      </div>
+      <aside class="lesson-guide" aria-label="Mensaje de la mascota SQL">
+        <img src="../../mascota-sql.svg" alt="La mascota SQL te acompaña en esta ruta.">
+        <p class="lesson-guide-bubble">¡Vamos a guardar, corregir y quitar productos paso a paso!</p>
+      </aside>
+    </section>
+
+    <div class="crud-content" id="crud-start">
+      <section class="crud-intro" aria-labelledby="crud-intro-title">
+        <p class="crud-kicker">TUS PRIMEROS CAMBIOS EN LA TABLA</p>
+        <h2 id="crud-intro-title">Ya tengo dónde guardar mis productos… ¿y ahora qué?</h2>
+        <p>Una vez que ya está creada tu tabla, tal vez pienses: “Ya tengo dónde guardar todos los productos de mi negocio, pero ¿cómo los agrego, los cambio o los quito?”. Para eso sirven los comandos <code>INSERT</code>, <code>UPDATE</code> y <code>DELETE</code>.</p>
+      </section>
+
+      <section class="crud-action" aria-labelledby="insert-title">
+        <span class="crud-action-number" aria-hidden="true">01</span>
+        <h2 id="insert-title"><code>INSERT</code>: agrega un producto</h2>
+        <p>Como primer paso, vamos a insertar un producto en la tabla. Para eso indicamos las columnas que vamos a llenar y, en el mismo orden, los valores que queremos guardar:</p>
+        <pre class="crud-code"><code>INSERT INTO producto (nombre, precio, stock, codigo_producto)
+VALUES ('queso', 20.0, 0, '495342');</code></pre>
+        <p>Con esto agregamos el queso con precio 20.0, stock 0 y código 495342. Omitimos <code>id_producto</code> porque tiene <code>AUTO_INCREMENT</code>: MySQL asigna ese identificador automáticamente.</p>
+        <p class="crud-note">Los valores deben respetar el tipo de dato y las reglas de cada columna. Si no coinciden —por ejemplo, si falta un valor obligatorio o se repite un código marcado como <code>UNIQUE</code>—, MySQL rechazará la operación.</p>
+      </section>
+
+      <section class="crud-action" aria-labelledby="update-title">
+        <span class="crud-action-number" aria-hidden="true">02</span>
+        <h2 id="update-title"><code>UPDATE</code>: corrige un dato</h2>
+        <p>Ahora imagina que anotaste mal el stock del queso. Puedes actualizarlo así:</p>
+        <pre class="crud-code"><code>UPDATE producto
+SET stock = 20
+WHERE codigo_producto = '495342';</code></pre>
+        <p>Este comando cambia el stock a 20 únicamente en el producto cuyo código es 495342. La condición <code>WHERE</code> indica qué fila queremos actualizar.</p>
+        <div class="crud-warning">
+          <strong>¡Ojo con el WHERE!</strong>
+          <p>Si omites la condición, el cambio se aplica a todos los productos. Por ejemplo, este comando pondría el stock de cada producto en 20:</p>
+          <pre class="crud-code"><code>UPDATE producto
+SET stock = 20;</code></pre>
+          <p>Antes de ejecutar un <code>UPDATE</code>, revisa que la condición identifique los registros que quieres cambiar.</p>
+        </div>
+      </section>
+
+      <section class="crud-action" aria-labelledby="delete-title">
+        <span class="crud-action-number" aria-hidden="true">03</span>
+        <h2 id="delete-title"><code>DELETE</code>: elimina un producto</h2>
+        <p>Por último, imagina que quieres quitar ese producto de la tabla. Puedes eliminar solo la fila que coincida con su código:</p>
+        <pre class="crud-code"><code>DELETE FROM producto
+WHERE codigo_producto = '495342';</code></pre>
+        <p>Así se elimina de <code>producto</code> el registro cuyo código es 495342. Sin un <code>WHERE</code>, borrarías todos los registros de la tabla; revisa bien la condición antes de ejecutar el comando.</p>
+      </section>
+
+      <p class="crud-transition">Ahora que ya puedes agregar, actualizar y eliminar productos, ¿cómo consultas lo que guardaste? En la siguiente lección veremos <code>SELECT</code> y cómo pedir la información que quieres encontrar.</p>
+    </div>
+
+    <nav class="lesson-navigation" aria-label="Navegación entre lecciones">
+      <a class="lesson-next" href="../index.html" aria-label="Continuar a la ruta de consultas SQL">
+        <span class="lesson-next-label">CONTINUAR · RUTA DE CONSULTAS</span>
+        <strong>Explorar las lecciones de consultas</strong>
+        <span class="lesson-next-arrow" aria-hidden="true">→</span>
+      </a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="../../index.html#inicio" aria-label="Manejo y Gestión DB, volver al inicio">
+      <img class="brand-mascot" src="../../mascota-sql.svg" alt="" aria-hidden="true">
+      <span>Manejo y <span class="brand-accent">Gestión DB</span></span>
+    </a>
+    <p>Aprende sobre bases de datos a tu ritmo.</p>
+    <span class="footer-copy">© 2026 Manejo y Gestión DB · Aprende a tu ritmo</span>
+  </footer>
+</body>
+</html>

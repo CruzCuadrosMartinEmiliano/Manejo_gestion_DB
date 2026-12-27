@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fffaf2">
+  <meta name="description" content="Conoce SQL y aprende a conversar con una base de datos.">
+  <title>Introducción a SQL | Manejo y Gestión DB</title>
+  <link rel="icon" type="image/svg+xml" href="../../mascota-sql.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../styles.css">
+  <link rel="stylesheet" href="../../secciones.css">
+  <link rel="stylesheet" href="css/introduccion.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../../index.html#inicio" aria-label="Manejo y Gestión DB, ir al inicio">
+        <img class="brand-mascot" src="../../mascota-sql.svg" alt="" aria-hidden="true">
+        <span>Manejo y <span class="brand-accent">Gestión DB</span></span>
+      </a>
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a href="../../index.html#aprendizaje" aria-current="page">Aprender</a>
+        <a href="../../index.html#practica">Explorar SQL</a>
+        <a href="../../index.html#progreso">Mi progreso</a>
+      </nav>
+      <a class="header-link" href="../../index.html#inicio">Ir a la portada <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main class="lesson-page lesson-topic lesson-topic-introduccion">
+    <section class="lesson-hero" aria-labelledby="lesson-title">
+      <div class="lesson-hero-copy">
+        <a class="lesson-back" href="../../index.html#aprendizaje"><span aria-hidden="true">←</span> Todos los temas</a>
+        <p class="lesson-kicker">DISEÑO Y CREACIÓN · LECCIÓN 01</p>
+        <h1 id="lesson-title">Introducción <span>a SQL.</span></h1>
+        <p class="lesson-description">Conoce el lenguaje que permite conversar con una base de datos.</p>
+        <a class="lesson-cta" href="../index.html">Ir a diseño y creación <span aria-hidden="true">↗</span></a>
+      </div>
+      <aside class="lesson-guide" aria-label="Mensaje de la mascota SQL">
+        <img src="../../mascota-sql.svg" alt="La mascota SQL te acompaña en esta ruta.">
+        <p class="lesson-guide-bubble">¡Vamos a aprender SQL paso a paso!</p>
+      </aside>
+    </section>
+
+    <div class="intro-content">
+      <section class="intro-card" aria-labelledby="sql-definition-title">
+        <p class="intro-eyebrow">PRIMEROS CONCEPTOS</p>
+        <h2 id="sql-definition-title">¿Qué es SQL?</h2>
+        <p><strong>SQL</strong> significa <em>Structured Query Language</em> (lenguaje de consulta estructurado). Es un lenguaje que usamos para comunicarnos con bases de datos relacionales: escribir instrucciones para definir cómo se organizan los datos y para consultar o cambiar la información guardada.</p>
+        <p>Una base de datos almacena información de forma organizada. SQL es la manera de pedirle al motor de base de datos que trabaje con esa información.</p>
+      </section>
+
+      <section class="intro-card" aria-labelledby="sql-purpose-title">
+        <p class="intro-eyebrow">¿QUÉ PUEDES HACER?</p>
+        <h2 id="sql-purpose-title">¿Para qué sirve?</h2>
+        <p>SQL permite realizar tareas habituales de gestión de datos, por ejemplo:</p>
+        <ul class="intro-purpose-list">
+          <li><strong>Crear</strong> bases de datos y tablas para organizar información.</li>
+          <li><strong>Consultar</strong> registros y filtrar los que cumplen una condición.</li>
+          <li><strong>Agregar, modificar o eliminar</strong> registros cuando los datos cambian.</li>
+          <li><strong>Relacionar</strong> tablas para consultar información conectada.</li>
+          <li><strong>Controlar</strong> permisos de acceso, según el motor y la configuración.</li>
+        </ul>
+      </section>
+
+      <section class="intro-card intro-engine" aria-labelledby="mysql-choice-title">
+        <p class="intro-eyebrow">EL MOTOR DE ESTA RUTA</p>
+        <h2 id="mysql-choice-title">¿Por qué vamos a usar MySQL?</h2>
+        <p>Usaremos <strong>MySQL</strong> porque es uno de los motores relacionales más populares y más utilizados en cursos y recursos para aprender SQL. Su edición Community es gratuita, cuenta con mucha documentación y se integra con MySQL Workbench, que nos permite trabajar con una interfaz gráfica.</p>
+        <p>También existen PostgreSQL, SQLite, SQL Server, MariaDB y Oracle Database, entre otros. Los conceptos fundamentales —como tablas, filtros y relaciones— son muy parecidos entre motores, aunque cada uno tiene diferencias de sintaxis, funciones y tipos de datos. Por ejemplo, <code>AUTO_INCREMENT</code> es propio de MySQL; otros motores pueden expresar esa idea de otra manera.</p>
+        <div class="intro-tool-roles">
+          <div>
+            <h3>MySQL Server</h3>
+            <p>Es el motor que almacena la base de datos y ejecuta las instrucciones SQL.</p>
+          </div>
+          <div>
+            <h3>MySQL Workbench</h3>
+            <p>Es una aplicación gráfica para conectarse al servidor, escribir consultas y ver sus resultados. Workbench no sustituye al servidor: ambos deben estar instalados.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="intro-card intro-installation" aria-labelledby="mysql-install-title">
+        <p class="intro-eyebrow">PREPARA TU ENTORNO</p>
+        <h2 id="mysql-install-title">Descarga e instala MySQL en Windows</h2>
+        <p>Instalaremos el servidor y Workbench por separado. Sigue los enlaces oficiales y elige el instalador MSI de Windows de 64 bits; la página de descargas muestra las versiones vigentes.</p>
+
+        <ol class="intro-steps">
+          <li>
+            <span class="intro-step-number" aria-hidden="true">01</span>
+            <div>
+              <h3>Descarga MySQL Community Server</h3>
+              <p>En la página oficial selecciona Windows (x86, 64-bit) y el paquete MSI de MySQL Community Server. Para empezar, puedes elegir la versión LTS que aparezca como vigente.</p>
+              <a class="intro-download-link" href="https://dev.mysql.com/downloads/mysql/" target="_blank" rel="noopener noreferrer">Descargar MySQL Server <span aria-hidden="true">↗</span></a>
+            </div>
+          </li>
+          <li>
+            <span class="intro-step-number" aria-hidden="true">02</span>
+            <div>
+              <h3>Instala y configura el servidor</h3>
+              <p>Abre el MSI y sigue el asistente. Al terminar, ejecuta MySQL Configurator para configurar el servidor como servicio de Windows. Para practicar en tu computadora, conserva el puerto predeterminado <code>3306</code> y establece una contraseña segura para el usuario <code>root</code>. Guárdala: Workbench la solicitará al conectarse.</p>
+              <a class="intro-reference-link" href="https://dev.mysql.com/doc/refman/8.4/en/windows-installation.html" target="_blank" rel="noopener noreferrer">Ver la guía oficial de instalación de Windows <span aria-hidden="true">↗</span></a>
+            </div>
+          </li>
+          <li>
+            <span class="intro-step-number" aria-hidden="true">03</span>
+            <div>
+              <h3>Descarga e instala MySQL Workbench</h3>
+              <p>Descarga el instalador MSI de Windows de 64 bits desde el sitio oficial y completa el asistente. Workbench es la interfaz gráfica que usaremos para conectarnos y escribir SQL.</p>
+              <a class="intro-download-link" href="https://dev.mysql.com/downloads/workbench/" target="_blank" rel="noopener noreferrer">Descargar MySQL Workbench <span aria-hidden="true">↗</span></a>
+            </div>
+          </li>
+          <li>
+            <span class="intro-step-number" aria-hidden="true">04</span>
+            <div>
+              <h3>Crea una conexión local</h3>
+              <p>Abre Workbench y pulsa el signo <strong>+</strong> junto a “MySQL Connections”. Ponle un nombre, selecciona “Standard (TCP/IP)”, escribe <code>127.0.0.1</code> como host, deja el puerto <code>3306</code>, y usa <code>root</code> como usuario. Pulsa “Test Connection” e introduce la contraseña configurada en el paso anterior.</p>
+              <a class="intro-reference-link" href="https://dev.mysql.com/doc/workbench/en/wb-getting-started-tutorial-create-connection.html" target="_blank" rel="noopener noreferrer">Ver el tutorial oficial para crear una conexión <span aria-hidden="true">↗</span></a>
+            </div>
+          </li>
+          <li>
+            <span class="intro-step-number" aria-hidden="true">05</span>
+            <div>
+              <h3>Abre una pestaña SQL y prueba</h3>
+              <p>Entra a la conexión y abre una pestaña de consulta. Pega estas instrucciones y pulsa el botón del rayo para ejecutarlas en tu servidor local:</p>
+              <pre class="intro-sql-code"><code>CREATE DATABASE IF NOT EXISTS practica_sql;
+USE practica_sql;
+SELECT 'Conexión lista' AS mensaje;</code></pre>
+              <p>Workbench mostrará el resultado de la consulta. En “Schemas”, actualiza la lista para ver la base de datos <code>practica_sql</code>.</p>
+            </div>
+          </li>
+        </ol>
+        <p class="intro-safety-note"><strong>Importante:</strong> estas instrucciones se ejecutan en el servidor local de tu computadora. No compartas la contraseña de <code>root</code> ni la uses en sitios públicos.</p>
+      </section>
+
+      <section class="intro-card intro-video-section" aria-labelledby="installation-video-title">
+        <p class="intro-eyebrow">GUÍA EN VIDEO</p>
+        <h2 id="installation-video-title">Instalación paso a paso</h2>
+        <p>Aquí estará mi video mostrando el proceso completo para instalar MySQL Server y MySQL Workbench, configurar el servidor y realizar la primera conexión.</p>
+        <figure class="intro-video-placeholder" aria-labelledby="installation-video-caption">
+          <span class="intro-video-play" aria-hidden="true">▶</span>
+          <figcaption id="installation-video-caption">
+            <strong>El video de instalación aparecerá aquí</strong>
+            <span>MySQL Server · MySQL Workbench · Conexión local</span>
+          </figcaption>
+        </figure>
+      </section>
+    </div>
+
+    <nav class="lesson-navigation" aria-label="Navegación entre lecciones">
+      <a class="lesson-next" href="../bases-de-datos/index.html" aria-label="Siguiente lección: Bases de datos">
+        <span class="lesson-next-label">SIGUIENTE LECCIÓN · 02</span>
+        <strong>Bases de datos</strong>
+        <span class="lesson-next-arrow" aria-hidden="true">→</span>
+      </a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="../../index.html#inicio" aria-label="Manejo y Gestión DB, volver al inicio">
+      <img class="brand-mascot" src="../../mascota-sql.svg" alt="" aria-hidden="true">
+      <span>Manejo y <span class="brand-accent">Gestión DB</span></span>
+    </a>
+    <p>Aprende sobre bases de datos a tu ritmo.</p>
+    <span class="footer-copy">© 2026 Manejo y Gestión DB · Aprende a tu ritmo</span>
+  </footer>
+</body>
+</html>

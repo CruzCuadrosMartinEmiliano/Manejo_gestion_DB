@@ -1,0 +1,217 @@
+.lesson-queries {
+  --lesson-accent: #568e78;
+  --lesson-surface: #eaf3ec;
+}
+
+.queries-example,
+.queries-curriculum {
+  width: min(1120px, calc(100% - 64px));
+  margin: 24px auto 0;
+}
+
+.queries-example {
+  display: grid;
+  align-items: center;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: 28px;
+  padding: clamp(24px, 5vw, 48px);
+  border-radius: 26px;
+  background: #342d3f;
+  box-shadow: 0 15px 34px rgba(58, 48, 69, 0.14);
+  color: #fffaf2;
+}
+
+.queries-eyebrow {
+  margin: 0 0 10px;
+  color: #a4d0b1;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+
+.queries-example h2,
+.queries-curriculum h2 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(24px, 3.2vw, 34px);
+  font-weight: 800;
+  letter-spacing: -0.8px;
+  line-height: 1.2;
+}
+
+.queries-example-copy > p:not(.queries-eyebrow) {
+  margin: 12px 0 0;
+  color: #e5dfeb;
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+.queries-example-copy code {
+  color: #c4e7ca;
+  font-family: Consolas, "Courier New", monospace;
+}
+
+.queries-example-copy .queries-static-note {
+  color: #c8bdcf;
+  font-size: 11px;
+}
+
+.queries-example-code {
+  overflow-x: auto;
+  margin: 0;
+  padding: clamp(22px, 4vw, 36px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 18px;
+  background: #26212e;
+  color: #f3cb83;
+  font-family: Consolas, "Courier New", monospace;
+  font-size: clamp(20px, 3vw, 31px);
+  font-weight: 700;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.queries-curriculum {
+  padding: 46px 0 72px;
+}
+
+.queries-curriculum-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.queries-curriculum-heading .queries-eyebrow {
+  color: #568e78;
+}
+
+.queries-curriculum h2 {
+  max-width: 620px;
+  color: #393444;
+}
+
+.queries-curriculum-heading > p {
+  max-width: 340px;
+  margin: 0;
+  color: #716b79;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.queries-card-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.queries-card {
+  display: grid;
+  min-width: 0;
+  align-items: center;
+  grid-template-columns: 42px minmax(0, 1fr) 22px;
+  gap: 13px;
+  padding: 16px;
+  border: 1px solid #eee8e2;
+  border-radius: 17px;
+  background: #fffefa;
+  box-shadow: 0 6px 16px rgba(79, 63, 91, 0.04);
+  color: #51485a;
+  transition: border-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
+}
+
+.queries-card:hover,
+.queries-card:focus-visible {
+  border-color: #b7d4be;
+  box-shadow: 0 11px 22px rgba(79, 63, 91, 0.09);
+  transform: translateY(-2px);
+}
+
+.queries-card-number {
+  display: grid;
+  width: 40px;
+  height: 40px;
+  place-items: center;
+  border-radius: 13px;
+  background: #eaf3ec;
+  color: #4f806b;
+  font-family: var(--font-display);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.queries-card-copy {
+  display: grid;
+  min-width: 0;
+  gap: 4px;
+}
+
+.queries-card-copy strong {
+  color: #443d4a;
+  font-family: var(--font-display);
+  font-size: 15px;
+  line-height: 1.4;
+}
+
+.queries-card-copy > span {
+  color: #766f7b;
+  font-size: 12px;
+  line-height: 1.55;
+}
+
+.queries-card-arrow {
+  color: #568e78;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+@media (max-width: 760px) {
+  .queries-example {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .queries-curriculum-heading {
+    align-items: start;
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 620px) {
+  .queries-example,
+  .queries-curriculum {
+    width: calc(100% - 36px);
+  }
+
+  .queries-example {
+    margin-top: 18px;
+    padding: 22px;
+    border-radius: 20px;
+  }
+
+  .queries-example-code {
+    padding: 19px 12px;
+    font-size: 17px;
+  }
+
+  .queries-curriculum {
+    padding: 36px 0 50px;
+  }
+
+  .queries-card-grid {
+    grid-template-columns: 1fr;
+    gap: 9px;
+  }
+
+  .queries-card {
+    grid-template-columns: 38px minmax(0, 1fr) 18px;
+    gap: 11px;
+    padding: 13px;
+  }
+
+  .queries-card-number {
+    width: 36px;
+    height: 36px;
+  }
+}

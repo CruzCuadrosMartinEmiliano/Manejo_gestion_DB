@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fffaf2">
+  <meta name="description" content="Aprende a definir tipos de datos y restricciones para tus columnas SQL.">
+  <title>Parametrizar tablas | Manejo y Gestión DB</title>
+  <link rel="icon" type="image/svg+xml" href="../../mascota-sql.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../styles.css">
+  <link rel="stylesheet" href="../../secciones.css">
+  <link rel="stylesheet" href="../css/diseno-leccion.css">
+  <link rel="stylesheet" href="css/parametrizar-tablas.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../../index.html#inicio" aria-label="Manejo y Gestión DB, ir al inicio">
+        <img class="brand-mascot" src="../../mascota-sql.svg" alt="" aria-hidden="true">
+        <span>Manejo y <span class="brand-accent">Gestión DB</span></span>
+      </a>
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a href="../../index.html#aprendizaje" aria-current="page">Aprender</a>
+        <a href="../../index.html#practica">Explorar SQL</a>
+        <a href="../../index.html#progreso">Mi progreso</a>
+      </nav>
+      <a class="header-link" href="../../index.html#inicio">Ir a la portada <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main class="lesson-page lesson-design lesson-topic-parametrizar">
+    <section class="lesson-hero" aria-labelledby="lesson-title">
+      <div class="lesson-hero-copy">
+        <a class="lesson-back" href="../../index.html#aprendizaje"><span aria-hidden="true">←</span> Todos los temas</a>
+        <p class="lesson-kicker">DISEÑO Y CREACIÓN · LECCIÓN 03</p>
+        <h1 id="lesson-title">Parametrizar <span>tus tablas.</span></h1>
+        <p class="lesson-description">Define qué tipo de dato acepta cada columna y agrega restricciones para organizar mejor la información.</p>
+        <a class="lesson-cta" href="#lesson-three-title">Comenzar la lección <span aria-hidden="true">↓</span></a>
+      </div>
+      <aside class="lesson-guide" aria-label="Mensaje de la mascota SQL">
+        <img src="../../mascota-sql.svg" alt="La mascota SQL te acompaña en esta ruta.">
+        <p class="lesson-guide-bubble">¡Vamos a darle reglas claras a cada dato!</p>
+      </aside>
+    </section>
+
+    <div class="design-lesson-content">
+      <section class="design-lesson" aria-labelledby="lesson-three-title">
+        <div class="design-lesson-heading">
+          <span class="design-lesson-number" aria-hidden="true">03</span>
+          <h2 id="lesson-three-title">Lección 3: parametrizar tus tablas</h2>
+        </div>
+        <p>En la lección anterior identificamos algunas columnas para la tabla <code>producto</code>. Ese ejemplo servía para pensar qué información guardar; para crear una tabla en MySQL también hay que indicar el tipo de dato de cada columna. Aquí veremos una definición completa para una tabla nueva.</p>
+        <p>Si ya existe una tabla llamada <code>producto</code>, no ejecutes otra vez <code>CREATE TABLE producto</code> con el mismo nombre. En la siguiente lección aprenderás a cambiar la estructura de una tabla existente con <code>ALTER TABLE</code>.</p>
+
+        <div class="design-code-group">
+          <h3>Tipos de datos:</h3>
+          <p><code>INT</code> guarda números enteros; aquí lo usaremos para contar unidades en <code>stock</code> y como tipo inicial de <code>precio</code>. <code>VARCHAR(50)</code> guarda texto de hasta 50 caracteres. En la siguiente lección cambiaremos <code>precio</code> a <code>DOUBLE</code> para mostrar cómo modificar el tipo de una columna.</p>
+        </div>
+
+        <p>Además del tipo de dato, podemos agregar restricciones para definir reglas que deben cumplir los valores:</p>
+        <ul class="design-rule-list">
+          <li><strong>PRIMARY KEY</strong><span>Identifica cada fila de la tabla. En este ejemplo, esa función la cumple <code>id_producto</code>.</span></li>
+          <li><strong>AUTO_INCREMENT</strong><span>Asigna automáticamente el siguiente número a la columna cuando se agrega una fila nueva.</span></li>
+          <li><strong>NOT NULL</strong><span>Exige que se proporcione un valor; la columna no puede quedar como <code>NULL</code>.</span></li>
+          <li><strong>UNIQUE</strong><span>Impide que se repita un valor en esa columna. Aquí lo usaremos para que cada <code>sku</code> sea distinto.</span></li>
+        </ul>
+
+        <div class="design-code-group">
+          <h3>Definición completa para una tabla nueva:</h3>
+          <pre class="design-code"><code>CREATE TABLE producto(
+    id_producto INT NOT NULL AUTO_INCREMENT,
+    nombre VARCHAR(50) NOT NULL,
+    precio INT NOT NULL,
+    stock INT NOT NULL,
+    sku VARCHAR(50) NOT NULL,
+    PRIMARY KEY (id_producto),
+    UNIQUE (sku)
+);</code></pre>
+          <p>En esta definición inicial, <code>precio</code> y <code>stock</code> guardan números enteros. Como <code>stock</code> es <code>NOT NULL</code>, al insertar un producto tendrás que indicar su cantidad. En la siguiente lección modificaremos el tipo de <code>precio</code>.</p>
+        </div>
+      </section>
+    </div>
+
+    <nav class="lesson-navigation" aria-label="Navegación entre lecciones">
+      <a class="lesson-next" href="../alter-table/index.html" aria-label="Siguiente lección: ALTER TABLE">
+        <span class="lesson-next-label">SIGUIENTE LECCIÓN · 04</span>
+        <strong>ALTER TABLE</strong>
+        <span class="lesson-next-arrow" aria-hidden="true">→</span>
+      </a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="../../index.html#inicio" aria-label="Manejo y Gestión DB, volver al inicio">
+      <img class="brand-mascot" src="../../mascota-sql.svg" alt="" aria-hidden="true">
+      <span>Manejo y <span class="brand-accent">Gestión DB</span></span>
+    </a>
+    <p>Aprende sobre bases de datos a tu ritmo.</p>
+    <span class="footer-copy">© 2026 Manejo y Gestión DB · Aprende a tu ritmo</span>
+  </footer>
+</body>
+</html>

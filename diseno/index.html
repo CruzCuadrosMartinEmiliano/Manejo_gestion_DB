@@ -12,7 +12,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../styles.css">
   <link rel="stylesheet" href="../secciones.css">
-  <link rel="stylesheet" href="diseno-leccion.css">
+  <link rel="stylesheet" href="css/diseno-leccion.css">
 </head>
 <body>
   <header class="site-header">
@@ -22,105 +22,36 @@
         <span>Manejo y <span class="brand-accent">Gestión DB</span></span>
       </a>
       <nav class="site-nav" aria-label="Navegación principal">
-        <a href="../index.html#diseno" aria-current="page">Diseño y creación</a>
-        <a href="../index.html#consultas">Consultas</a>
-        <a href="../index.html#problemas">Problemas avanzados</a>
+        <a href="../index.html#aprendizaje" aria-current="page">Aprender</a>
+        <a href="../index.html#practica">Explorar SQL</a>
+        <a href="../index.html#progreso">Mi progreso</a>
       </nav>
-      <a class="header-link" href="../index.html#explorar">Todos los temas <span aria-hidden="true">↗</span></a>
+      <a class="header-link" href="../index.html#inicio">Ir a la portada <span aria-hidden="true">↗</span></a>
     </div>
   </header>
 
   <main class="lesson-page lesson-design">
     <section class="lesson-hero" aria-labelledby="lesson-title">
       <div class="lesson-hero-copy">
-        <a class="lesson-back" href="../index.html#explorar"><span aria-hidden="true">←</span> Todos los temas</a>
-        <p class="lesson-kicker">RUTA 01 · LOS CIMIENTOS</p>
+        <a class="lesson-back" href="../index.html#aprendizaje"><span aria-hidden="true">←</span> Todos los temas</a>
+        <p class="lesson-kicker">RUTA DE DISEÑO Y CREACIÓN</p>
         <h1 id="lesson-title">Diseña tu primera <span>base de datos.</span></h1>
-        <p class="lesson-description">Vamos a convertir una idea sencilla en información ordenada. Sin complicaciones: empezamos por lo que quieres guardar.</p>
-        <a class="lesson-cta" href="../index.html#explorar">Explorar otros temas <span aria-hidden="true">↓</span></a>
+        <p class="lesson-description">Explora las lecciones para organizar datos, definir tus tablas y ajustar su estructura.</p>
+        <a class="lesson-cta" href="bases-de-datos/index.html">Comenzar las lecciones <span aria-hidden="true">→</span></a>
       </div>
       <aside class="lesson-guide" aria-label="Mensaje de la mascota SQL">
         <img src="../mascota-sql.svg" alt="La mascota SQL te acompaña en esta ruta.">
-        <p class="lesson-guide-bubble">¡Hola! Vamos a poner cada dato en su lugar.</p>
+        <p class="lesson-guide-bubble">¡Vamos paso a paso, desde crear la base hasta ajustar sus tablas!</p>
       </aside>
     </section>
 
-    <div class="design-lesson-content">
-      <section class="design-story" aria-label="Introducción">
-        <p>Imaginemos que vamos a crear una aplicación web para la gestión de un negocio de abarratos, que se necesita para esto la persona de abarrotes lo que quiere es tener una gestión de lo que entra y de lo que se va de su tienda, asi como de los ingresos de los gastos que llevara la misma, Imaginate que tu como alguien que quiere contener estos datos que es lo que arias, En lo primero que piensas es lo puedo escribir en este papel no? o puedo guardar estos datos en un Excel, pues bueno hay una forma mas fácil para organizar todos estos datos y llevar a la creación total de un sistiema que contenga todos estos datos.</p>
-      </section>
-
-      <section class="design-lesson" aria-labelledby="lesson-one-title">
-        <div class="design-lesson-heading">
-          <span class="design-lesson-number" aria-hidden="true">01</span>
-          <h2 id="lesson-one-title">Como primera lección:</h2>
-        </div>
-        <p>1- lo primero que debes que hacer es crear una base de datos, que es una base de datos?, una base de datos sirve para gestionar y organizar datos y relacionarlos entre si, las bases de datos se dividen en 2 que son muy importantes pero que en este apartado solo hablare de la mas común, Relacional y No Relacional, por el momento solo hablare del concepto, ya mas adelante profundizare mas en el tema.</p>
-
-        <div class="design-code-group">
-          <h3>Creación:</h3>
-          <p>El comando que se utiliza para la creación de una base de datos es el siguiente:</p>
-          <pre class="design-code"><code>CREATE DATABASE 'mercado';</code></pre>
-          <p>una ves creada la base de datos para usarla tendremos que colocar el comando:</p>
-          <pre class="design-code"><code>use mercado;</code></pre>
-        </div>
-      </section>
-
-      <section class="design-lesson" aria-labelledby="lesson-two-title">
-        <div class="design-lesson-heading">
-          <span class="design-lesson-number" aria-hidden="true">02</span>
-          <h2 id="lesson-two-title">Segunda lección:</h2>
-        </div>
-        <p>Una ves ya creada tu base de datos puedes empezar a organizar de una forma mas concreta tus datos dentro de ella para continuar quiero hablar de 2 conceptos Entidad y atributos, para esto quiero que pienses en entidad en aquello que va contener todos los datos y los atributos como características personales que tienen estas entidades.</p>
-        <p>Ejemplo: Un producto que atributos tiene?, tu podrías estar pensando en el nombre, en el precio, o inclusive hasta en el código de barras o sección a la que pertenece, todo esto esta bien pero ojo a este producto le falta algo Un identificador como se podría presentar este identificador: id_producto por ejemplo</p>
-        <p>con esto ya podemos empezar a crear una de las muchas tablas que va a contener nuestra base de datos;</p>
-
-        <div class="design-code-group">
-          <h3>Creación:</h3>
-          <p>el comando que se utiliza para la creación de una tabla es el siguiente:</p>
-          <pre class="design-code"><code>CREATE TABLE producto(
-    id_producto,
-    nombre,
-    precio,
-    Sku
-);</code></pre>
-        </div>
-
-        <p>Listo tu tabla en tu base de datos a sido creada!</p>
-        <p>Tu como principiante podrías llegar a decir wow que fácil asi se hace una tabla para  tu base de datos no?</p>
-        <p>Pues casi pero hay algo muy importante que puedes hacer y para hacerlo primero debes de ejecutar el siguiente comando</p>
-        <pre class="design-code design-code-warning"><code>DROP TABLE producto;</code></pre>
-        <p>Que hace el comando DROP?; el comando drop lo que hace es borrar toda tu tabla incluyendo si ya contiene datos en sus filas.</p>
-      </section>
-
-      <section class="design-lesson" aria-labelledby="lesson-three-title">
-        <div class="design-lesson-heading">
-          <span class="design-lesson-number" aria-hidden="true">03</span>
-          <h2 id="lesson-three-title">Tercer Lección parametrizar tus tablas:</h2>
-        </div>
-        <p>Aquí lo que se ara es que se reutilizara la anterior tabla ya creada y se empezara a especificar que es lo que va a contener cada una de sus columnas;</p>
-        <p>En esta tabla solo tendrás que saberte los siquientes conceptos int y varchar(), que es esto?, int y varchar es una especificación para el tipo de dato que va a recibir esta Columba por ejemplo int solo recibirá números enteros asi como varchar solo recibirá cadenas de texto.</p>
-        <p>Aparte de saberte estos conceptos principales que se van a utilizar que son los tipos de datos, también hay una forma mas de limitar los datos que aceptan estas columnas los que veremos son:</p>
-        <ul class="design-constraints">
-          <li>PRIMARY KEY</li>
-          <li>AUTO_INCREMENT</li>
-          <li>NOT NULL</li>
-          <li>UNIQUE</li>
-        </ul>
-        <p>Para que sirve cada uno?; Primary key piénsalo como el que dice quien es el que manda de la tabla de forma técnica lo que hace el primary key es que al que se le ponga ese parámetro será el identificador de cada uno de los elementos de la tabla, Ahora Auto_increment como el nombre lo dice a los datos que se les agrege esto se auto incrementaran solos este normalmente se agrega a las llaves primarias; EL not null es uno de los mas importantes a la hora de parametrizar tu tabla ya que lo que hace es que en estos campos en lo que se especifique no se puedan dejar valores en blanco; y por ultimo el UNIQUE, lo que hace el unique es que a las columnas que se le pongan este parámetro por ejemplo Sku es que no podrán haber 2 skus iguales esto evitando que se llegen a translapar los mismos cuando se haga una QUERY a la base de datos.</p>
-
-        <div class="design-code-group">
-          <h3>Creación:</h3>
-          <pre class="design-code"><code>CREATE TABLE producto(
-    id_producto int PRIMARY KEY AUTO_INCREMENT NOT NULL,
-    nombre varchar(50) NOT NULL,
-    precio int NOT NULL,
-    Sku varchar(50) NOT NULL,
-    UNIQUE(sku)
-);</code></pre>
-        </div>
-      </section>
-    </div>
+    <nav class="lesson-navigation" aria-label="Navegación entre lecciones">
+      <a class="lesson-next" href="bases-de-datos/index.html" aria-label="Ir a la lección 2: Bases de datos">
+        <span class="lesson-next-label">LECCIÓN 02</span>
+        <strong>Bases de datos</strong>
+        <span class="lesson-next-arrow" aria-hidden="true">→</span>
+      </a>
+    </nav>
   </main>
 
   <footer class="site-footer">

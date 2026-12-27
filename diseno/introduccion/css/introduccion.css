@@ -1,0 +1,241 @@
+.lesson-topic-introduccion {
+  --lesson-accent: #8062b5;
+  --lesson-surface: #f2ecfb;
+}
+
+.intro-content {
+  display: grid;
+  width: min(940px, calc(100% - 64px));
+  gap: 18px;
+  margin: 0 auto;
+  padding: 34px 0 70px;
+}
+
+.intro-card {
+  padding: clamp(22px, 4vw, 36px);
+  border: 1px solid #eee8e2;
+  border-radius: 22px;
+  background: #fffefa;
+  box-shadow: 0 8px 23px rgba(79, 63, 91, 0.045);
+  color: #6d6671;
+}
+
+.intro-eyebrow {
+  margin: 0 0 9px;
+  color: var(--lesson-accent);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+
+.intro-card h2 {
+  margin: 0 0 13px;
+  color: #443d4a;
+  font-family: var(--font-display);
+  font-size: clamp(23px, 3.5vw, 31px);
+  letter-spacing: -0.8px;
+  line-height: 1.25;
+}
+
+.intro-card p {
+  margin: 0 0 12px;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.intro-card p:last-child {
+  margin-bottom: 0;
+}
+
+.intro-purpose-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin: 17px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.intro-purpose-list li {
+  padding: 13px 15px;
+  border-radius: 14px;
+  background: #f7f3fa;
+  color: #6d6671;
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.intro-tool-roles {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.intro-tool-roles > div {
+  padding: 17px;
+  border: 1px solid #eee8e2;
+  border-radius: 15px;
+  background: #fffaf5;
+}
+
+.intro-tool-roles h3,
+.intro-steps h3 {
+  margin: 0 0 7px;
+  color: #49424f;
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.intro-tool-roles p {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.intro-steps {
+  display: grid;
+  gap: 13px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: installation-step;
+}
+
+.intro-steps > li {
+  display: grid;
+  align-items: start;
+  grid-template-columns: 39px minmax(0, 1fr);
+  gap: 14px;
+  padding: 19px;
+  border: 1px solid #eee8e2;
+  border-radius: 17px;
+  background: #fffdfa;
+}
+
+.intro-step-number {
+  display: grid;
+  width: 36px;
+  height: 36px;
+  place-items: center;
+  border-radius: 13px;
+  background: #f1eafb;
+  color: var(--lesson-accent);
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.intro-steps p {
+  margin: 0 0 10px;
+  font-size: 13px;
+}
+
+.intro-download-link,
+.intro-reference-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 3px;
+  color: var(--lesson-accent);
+  font-size: 12px;
+  font-weight: 800;
+  line-height: 1.6;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.intro-sql-code {
+  overflow-x: auto;
+  margin: 12px 0;
+  padding: 16px;
+  border-radius: 13px;
+  background: #342d3f;
+  color: #fffaf2;
+  font-family: Consolas, "Courier New", monospace;
+  font-size: 12px;
+  line-height: 1.8;
+  tab-size: 2;
+}
+
+.intro-safety-note {
+  margin: 17px 0 0 !important;
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: #edf5ef;
+  color: #587261;
+  font-size: 12px !important;
+}
+
+.intro-video-placeholder {
+  display: grid;
+  min-height: 280px;
+  place-content: center;
+  justify-items: center;
+  gap: 14px;
+  margin: 19px 0 0;
+  padding: 28px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 18px;
+  background:
+    radial-gradient(circle at 50% 35%, rgba(128, 98, 181, 0.38), transparent 34%),
+    #342d3f;
+  color: #fffaf2;
+  text-align: center;
+}
+
+.intro-video-play {
+  display: grid;
+  width: 58px;
+  height: 58px;
+  place-items: center;
+  padding-left: 4px;
+  border-radius: 50%;
+  background: #a8d1b3;
+  color: #342d3f;
+  font-size: 21px;
+}
+
+.intro-video-placeholder figcaption {
+  display: grid;
+  gap: 5px;
+}
+
+.intro-video-placeholder strong {
+  font-family: var(--font-display);
+  font-size: 16px;
+}
+
+.intro-video-placeholder figcaption span {
+  color: #d7cede;
+  font-size: 12px;
+}
+
+@media (max-width: 700px) {
+  .intro-content {
+    width: calc(100% - 36px);
+    padding-top: 22px;
+  }
+
+  .intro-purpose-list,
+  .intro-tool-roles {
+    grid-template-columns: 1fr;
+  }
+
+  .intro-steps > li {
+    grid-template-columns: 32px minmax(0, 1fr);
+    gap: 10px;
+    padding: 15px;
+  }
+
+  .intro-step-number {
+    width: 31px;
+    height: 31px;
+    border-radius: 11px;
+  }
+
+  .intro-video-placeholder {
+    min-height: 190px;
+    padding: 20px;
+  }
+}
